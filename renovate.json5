@@ -19,8 +19,8 @@
     },
     {
       // Lockstep peer dep on vitest. Must stay below the cloudflare rule so the
-      // last-match-wins precedence pulls @cloudflare/vitest-pool-workers here.
-      matchPackageNames: ["vitest", "@vitest/**", "@cloudflare/vitest-pool-workers"],
+      // last-match-wins precedence pulls @cloudflare/vitest-plugin here.
+      matchPackageNames: ["vitest", "@vitest/**", "@cloudflare/vitest-plugin"],
       groupName: "vitest",
     },
     {
