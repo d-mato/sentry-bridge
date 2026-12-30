@@ -92,6 +92,11 @@ describe("POST /admin/projects", () => {
     });
     expect(res.status).toBe(400);
   });
+
+  it("rejects a malformed url", async () => {
+    const res = await post({ projectId: "777", destinationUrl: "not a url" });
+    expect(res.status).toBe(400);
+  });
 });
 
 describe("DELETE /admin/projects/:projectId", () => {
