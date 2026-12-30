@@ -9,8 +9,6 @@ type Bindings = {
   ADMIN_TOKEN: string;
 };
 
-const ALLOWED_HOSTS = new Set(["hooks.slack.com", "discord.com"]);
-
 const projectInput = z.object({
   projectId: z
     .string()
@@ -18,10 +16,12 @@ const projectInput = z.object({
       /^\d+$/,
       "projectId must be a numeric string (Sentry internal project ID)",
     ),
-  destinationUrl: z.url().refine((value) => {
-    const parsed = new URL(value);
-    return parsed.protocol === "https:" && ALLOWED_HOSTS.has(parsed.hostname);
-  }, "destinationUrl must be https and host must be hooks.slack.com or discord.com"),
+  destinationUrl: z.url({
+    protocol: /^https$/,
+    hostname: /^(hooks\.slack\.com|discord\.com)$/,
+    error:
+      "destinationUrl must be https and host must be hooks.slack.com or discord.com",
+  }),
 });
 
 const admin = new Hono<{ Bindings: Bindings }>();
