@@ -29,7 +29,7 @@ importers:
         version: 5.20261217.1
       '@slack/types':
         specifier: ^3.0.0
-        version: 3.0.0
+        version: 3.6.0
       discord-api-types:
         specifier: ^0.38.47
         version: 0.38.53
@@ -636,8 +636,8 @@ packages:
     resolution: {integrity: sha512-P1Cz1dWaFfR4IR+U13mqqiGsLFf1KbayybWwdd2vfctdV6hDpUkgCY0nKOLLTMSoRd/jJNjtbqzf13K8DCCXQw==}
     engines: {node: '>=18'}
 
-  '@slack/types@3.0.0':
-    resolution: {integrity: sha512-KNOqpnNAlsFt5Jk9XBclslQ0lobRIg/0tnhpmvZJAglHJx9E8oceN8hC3gaBzkR6UzQ9Wzq4rLsJ98wUcxWPfw==}
+  '@slack/types@3.6.0':
+    resolution: {integrity: sha512-6It3maxpJFEwTyAJV8JN1ndz8egTo/p94+GnMvUB6v1g3oA872TUUDzyHg9u277F2819szodSpmXpNHeOYmwsA==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
   '@speed-highlight/core@1.2.15':
@@ -1631,7 +1631,7 @@ snapshots:
 
   '@sindresorhus/is@7.2.0': {}
 
-  '@slack/types@3.0.0': {}
+  '@slack/types@3.6.0': {}
 
   '@speed-highlight/core@1.2.15': {}
 
